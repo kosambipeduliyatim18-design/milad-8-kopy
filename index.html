@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Milad 8 Tahun KOPY - Bersinergi Bersama Mewujudkan Senyum Ceria Mereka</title>
+  <style>
+    :root {
+      --primary: #7e1696;
+      --primary-dark: #5c0e6e;
+      --primary-light: #f6eaf9;
+      --accent: #e91e63;
+      --gold: #f59e0b;
+      --text-dark: #1f2937;
+      --text-muted: #4b5563;
+      --bg-body: #f3f4f6;
+      --white: #ffffff;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe5d;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-body);
+      color: var(--text-dark);
+      line-height: 1.65;
+    }
+
+    .lp-wrapper {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: var(--white);
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+      overflow-x: hidden;
+    }
+
+    /* Transisi Gerakan Saat Di-scroll ke Bawah */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Header */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 20px;
+      background: var(--white);
+      border-bottom: 1px solid #eee;
+      position: sticky;
+      top: 0;
+      z-index: 99;
+    }
+
+    .brand-kopy {
+      font-weight: 800;
+      font-size: 1rem;
+      color: var(--primary);
+    }
+
+    .brand-badge {
+      background: var(--primary);
+      color: var(--white);
+      padding: 4px 10px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, var(--primary-light) 0%, var(--white) 100%);
+      padding: 28px 20px 28px;
+      text-align: center;
+    }
+
+    .tag-milad {
+      display: inline-block;
+      background-color: var(--accent);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 0.8rem;
+      letter-spacing: 1px;
+      padding: 6px 16px;
+      border-radius: 50px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      line-height: 1.3;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 span {
+      color: var(--primary);
+      display: block;
+      font-size: 1.85rem;
+      margin-top: 4px;
+    }
+
+    .hero p.subtitle {
+      font-size: 0.98rem;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .hero-media {
+      width: 100%;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(126, 22, 150, 0.15);
+      margin-bottom: 20px;
+      background: #eee;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .media-caption {
+      background: var(--primary);
+      color: var(--white);
+      font-size: 0.82rem;
+      padding: 8px 12px;
+      font-weight: 600;
+    }
+
+    .highlight-offer {
+      background: #fffbeb;
+      border: 2px dashed var(--gold);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .highlight-offer .nominal {
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--accent);
+      margin: 4px 0;
+    }
+
+    .btn-cta {
+      display: block;
+      width: 100%;
+      background: linear-gradient(90deg, var(--accent), #d81b60);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.05rem;
+      padding: 16px 20px;
+      border-radius: 50px;
+      text-align: center;
+      box-shadow: 0 6px 18px rgba(233, 30, 99, 0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(233, 30, 99, 0.45);
+    }
+
+    /* Section General */
+    .section {
+      padding: 28px 20px;
+      border-top: 8px solid var(--bg-body);
+    }
+
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 14px;
+      text-align: center;
+      line-height: 1.35;
+    }
+
+    .story-text p {
+      margin-bottom: 14px;
+      font-size: 0.97rem;
+      color: var(--text-dark);
+    }
+
+    .event-info-banner {
+      background: var(--primary);
+      color: var(--white);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+      margin-bottom: 18px;
+    }
+
+    .event-info-banner .target {
+      display: inline-block;
+      background: var(--gold);
+      color: #111;
+      font-weight: 800;
+      font-size: 0.85rem;
+      padding: 4px 14px;
+      border-radius: 50px;
+      margin-bottom: 8px;
+    }
+
+    .event-info-banner h3 {
+      font-size: 1.05rem;
+      margin-bottom: 4px;
+    }
+
+    .activity-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .activity-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--primary-light);
+      padding: 14px;
+      border-radius: 12px;
+      border-left: 5px solid var(--primary);
+    }
+
+    .activity-icon {
+      width: 42px;
+      height: 42px;
+      background: var(--primary);
+      color: var(--white);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      flex-shrink: 0;
+    }
+
+    .activity-card h4 {
+      font-size: 1rem;
+      color: var(--primary-dark);
+      margin-bottom: 2px;
+    }
+
+    .activity-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* Galeri Dokumentasi */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .gallery-item {
+      background: #f9fafb;
+      border-radius: 10px;
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #e5e7eb;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Dalil / Kutipan */
+    .quote-box {
+      background: linear-gradient(135deg, #2e1065, #581c87);
+      color: var(--white);
+      padding: 22px 18px;
+      border-radius: 14px;
+      text-align: center;
+    }
+
+    .quote-box p {
+      font-style: italic;
+      font-size: 0.95rem;
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    .quote-box span {
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #fde047;
+    }
+
+    /* Keunggulan Sinergi */
+    .check-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.95rem;
+      background: #f9fafb;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid #e5e7eb;
+    }
+
+    .check-icon {
+      color: #16a34a;
+      font-weight: 900;
+      font-size: 1.1rem;
+      line-height: 1.3;
+    }
+
+    /* Donasi & QRIS */
+    .donation-box {
+      background: var(--primary-light);
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      padding: 20px 16px;
+    }
+
+    .preset-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .preset-btn {
+      background: var(--white);
+      border: 2px solid #d8b4fe;
+      border-radius: 10px;
+      padding: 12px 8px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .preset-btn.active,
+    .preset-btn:hover {
+      background: var(--primary);
+      color: var(--white);
+      border-color: var(--primary);
+    }
+
+    .input-group {
+      margin-bottom: 14px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text-dark);
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid #cbd5e1;
+      font-size: 1rem;
+      background: var(--white);
+    }
+
+    .payment-column {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .bank-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 14px;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .bank-info .bank-name {
+      font-weight: 800;
+      color: #00529c;
+      font-size: 0.95rem;
+    }
+
+    .bank-info .rek-num {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      letter-spacing: 0.5px;
+    }
+
+    .bank-info .rek-owner {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .btn-copy {
+      background: var(--primary);
+      color: var(--white);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .btn-copy:active {
+      transform: scale(0.96);
+    }
+
+    .qris-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid #e2e8f0;
+      text-align: center;
+    }
+
+    .qris-title {
+      font-weight: 800;
+      color: var(--primary-dark);
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .qris-subtitle {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .qris-frame {
+      width: 220px;
+      max-width: 100%;
+      aspect-ratio: 1 / 1;
+      margin: 0 auto 10px;
+      background: var(--white);
+      border: 2px solid #e5e7eb;
+      border-radius: 12px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .qris-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .qris-note {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-dark);
+    }
+
+    .btn-wa {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--whatsapp);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 15px;
+      border-radius: 50px;
+      margin-top: 8px;
+      box-shadow: 0 5px 15px rgba(37, 211, 102, 0.35);
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-wa:hover {
+      background: var(--whatsapp-dark);
+    }
+
+    /* Footer */
+    .footer {
+      background: #1f2937;
+      color: #d1d5db;
+      padding: 28px 20px;
+      font-size: 0.88rem;
+    }
+
+    .footer h4 {
+      color: var(--white);
+      font-size: 1rem;
+      margin-bottom: 8px;
+    }
+
+    .footer p {
+      margin-bottom: 12px;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid #374151;
+      padding-top: 14px;
+      margin-top: 14px;
+      text-align: center;
+      font-size: 0.8rem;
+      color: #9ca3af;
+    }
+
+    /* Toast Notifikasi */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #111827;
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 50px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+      z-index: 999;
+    }
+
+    .toast.show {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="lp-wrapper">
+    <!-- Header -->
+    <header class="top-bar">
+      <div class="brand-kopy">KOSAMBI PEDULI YATIM</div>
+      <span class="brand-badge">MILAD KE-8</span>
+    </header>
+
+    <!-- 1. HERO SECTION -->
+    <section class="hero reveal">
+      <div class="tag-milad">8 Tahun Bersinergi Bersama</div>
+      <h1>
+        Mari Bersama Mewujudkan
+        <span>SENYUM CERIA MEREKA</span>
+      </h1>
+      <p class="subtitle">
+        Jangan tunda kebaikan! Hadirkan momen tak terlupakan bagi <strong>100 adik-adik yatim binaan KOPY</strong> di momentum Milad ke-8 Kosambi Peduli Yatim.
+      </p>
+
+      <div class="hero-media">
+        <img src="img/hero-milad.jpg" alt="Keceriaan Adik Yatim KOPY" />
+        <div class="media-caption">
+          📅 Minggu, 27 Desember 2026 | 📍 Bandara City Mall
+        </div>
+      </div>
+
+      <div class="highlight-offer">
+        <p style="font-size: 0.95rem;">Patungan kebahagiaan mulai dari</p>
+        <div class="nominal">Rp 50.000 / Paket Ceria</div>
+        <p style="font-size: 0.85rem; color: #6b7280;">
+          Membantu adik-adik yatim bermain, makan bersama, dan menerima santunan.
+        </p>
+      </div>
+
+      <a href="#form-donasi" class="btn-cta">YA, SAYA MAU BERSINERGI ✨</a>
+    </section>
+
+    <!-- 2. CERITA & LATAR BELAKANG -->
+    <section class="section story-text reveal" id="cerita-milad">
+      <h2 class="section-title">Assalamu'alaikum #OrangBaik, Mari Jadi Bagian dari Kebahagiaan Mereka</h2>
+      <p>
+        Perkenalkan, kami dari <strong>Kosambi Peduli Yatim (KOPY)</strong> — gerakan sosial kemanusiaan yang tumbuh di wilayah Kosambi sejak tahun 2018.
+      </p>
+      <p>
+        Alhamdulillah, KOPY kini genap menapaki usia ke-<strong>8 Tahun</strong>. Perjalanan ini terus berjalan berkat sinergi dan kepedulian para donatur, relawan, serta masyarakat sekitar.
+      </p>
+      <p>
+        Di momen Milad ke-8 ini, kami mengajak Anda untuk bersinergi menghadirkan kebahagiaan nyata bagi <strong>100 adik yatim binaan KOPY</strong> melalui pengalaman seru bermain, makan bersama, dan santunan.
+      </p>
+    </section>
+
+    <!-- 3. RANGKAIAN KEGIATAN -->
+    <section class="section reveal">
+      <h2 class="section-title">Rangkaian Kegiatan Milad Ke-8 KOPY</h2>
+
+      <div class="event-info-banner">
+        <span class="target">🎯 Target: 100 Adik Yatim</span>
+        <h3>Minggu, 27 Desember 2026</h3>
+        <p style="font-size: 0.9rem; opacity: 0.95;">Bertempat di Bandara City Mall, Tangerang</p>
+      </div>
+
+      <div class="activity-list">
+        <div class="activity-card">
+          <div class="activity-icon">🎡</div>
+          <div>
+            <h4>Bermain Bersama di Playground</h4>
+            <p>Memberikan pengalaman bermain yang seru, aman, dan penuh tawa ceria bagi adik-adik yatim.</p>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <div class="activity-icon">🍽️</div>
+          <div>
+            <h4>Makan Bersama di Food Area</h4>
+            <p>Menikmati hidangan penuh kehangatan dan kebersamaan antara adik yatim dan relawan.</p>
+          </div>
+        </div>
+
+        <div class="activity-card">
+          <div class="activity-icon">🎁</div>
+          <div>
+            <h4>Santunan & Puncak Acara Milad</h4>
+            <p>Penyerahan paket santunan dan doa bersama untuk keberkahan seluruh donatur yang bersinergi.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. DOKUMENTASI KEGIATAN -->
+    <section class="section reveal">
+      <h2 class="section-title">Dokumentasi Kebersamaan KOPY</h2>
+      <p style="text-align: center; font-size: 0.9rem; color: var(--text-muted);">
+        Potret kehangatan dan keceriaan bersama adik-adik yatim binaan Kosambi Peduli Yatim:
+      </p>
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="img/galeri-1.jpg" alt="Dokumentasi KOPY 1" />
+        </div>
+        <div class="gallery-item">
+          <img src="img/galeri-2.jpg" alt="Dokumentasi KOPY 2" />
+        </div>
+        <div class="gallery-item">
+          <img src="img/galeri-3.jpg" alt="Dokumentasi KOPY 3" />
+        </div>
+        <div class="gallery-item">
+          <img src="img/galeri-4.jpg" alt="Dokumentasi KOPY 4" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. DALIL / KUTIPAN -->
+    <section class="section reveal">
+      <div class="quote-box">
+        <p>
+          “Aku dan orang yang menanggung anak yatim (kedudukannya) di surga seperti ini,” kemudian beliau shallallahu ‘alaihi wa sallam mengisyaratkan jari telunjuk dan jari tengah beliau, serta agak merenggangkan keduanya.
+        </p>
+        <span>(HR. Bukhari)</span>
+      </div>
+    </section>
+
+    <!-- 6. MENGAPA BERSINERGI -->
+    <section class="section reveal">
+      <h2 class="section-title">Mengapa Bersinergi di Milad Ke-8 KOPY?</h2>
+      <ul class="check-list">
+        <li>
+          <span class="check-icon">✔</span>
+          <div><strong>Dampak Langsung & Nyata:</strong> Dana disalurkan langsung untuk tiket bermain, konsumsi, dan santunan 100 adik yatim binaan di wilayah Kosambi.</div>
+        </li>
+        <li>
+          <span class="check-icon">✔</span>
+          <div><strong>Pengelolaan Amanah & Transparan:</strong> Dikelola oleh tim relawan Kosambi Peduli Yatim dengan dokumentasi kegiatan yang jelas.</div>
+        </li>
+        <li>
+          <span class="check-icon">✔</span>
+          <div><strong>Terbuka untuk Kolaborasi:</strong> Bisa berpartisipasi melalui donasi perorangan, komunitas, maupun dukungan usaha/UMKM.</div>
+        </li>
+        <li>
+          <span class="check-icon">✔</span>
+          <div><strong>Didoakan 100 Anak Yatim:</strong> Setiap kebaikan Anda akan diiringi doa tulus dari adik-adik yatim di hari istimewa Milad.</div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 7. FORM, REKENING & QRIS DONASI -->
+    <section class="section reveal" id="form-donasi">
+      <h2 class="section-title">Jangan Ragu! Siapkan Ladang Pahalamu Hari Ini</h2>
+      <p style="text-align: center; font-size: 0.92rem; color: var(--text-muted); margin-bottom: 18px;">
+        Pilih paket kebahagiaan atau masukkan nominal terbaik Anda, lalu salurkan ke rekening atau QRIS resmi di bawah ini:
+      </p>
+
+      <div class="donation-box">
+        <div class="preset-grid">
+          <button type="button" class="preset-btn active" onclick="pilihNominal(50000, this)">Rp 50.000</button>
+          <button type="button" class="preset-btn" onclick="pilihNominal(100000, this)">Rp 100.000</button>
+          <button type="button" class="preset-btn" onclick="pilihNominal(250000, this)">Rp 250.000</button>
+          <button type="button" class="preset-btn" onclick="pilihNominal(500000, this)">Rp 500.000</button>
+        </div>
+
+        <div class="input-group">
+          <label for="namaDonatur">Nama Donatur / Hamba Allah</label>
+          <input type="text" id="namaDonatur" placeholder="Contoh: Hamba Allah / Budi" />
+        </div>
+
+        <div class="input-group">
+          <label for="nominalInput">Nominal Donasi (Rp)</label>
+          <input type="number" id="nominalInput" value="50000" min="10000" />
+        </div>
+
+        <p style="font-size: 0.85rem; font-weight: 700; margin-bottom: 8px; color: var(--primary-dark);">
+          Salurkan Donasi Terbaikmu ke Rekening atau QRIS Resmi:
+        </p>
+
+        <div class="payment-column">
+          <!-- Rekening BCA 1 -->
+          <div class="bank-card">
+            <div class="bank-info">
+              <div class="bank-name">BANK BCA</div>
+              <div class="rek-num">8840-3606-45</div>
+              <div class="rek-owner">a.n <strong>Roilah</strong> (Bendahara I)</div>
+            </div>
+            <button type="button" class="btn-copy" onclick="salinRekening('8840360645')">Salin No. Rek</button>
+          </div>
+
+          <!-- Rekening BCA 2 -->
+          <div class="bank-card">
+            <div class="bank-info">
+              <div class="bank-name">BANK BCA</div>
+              <div class="rek-num">7125-3714-00</div>
+              <div class="rek-owner">a.n <strong>Selvia Divani</strong> (Bendahara II)</div>
+            </div>
+            <button type="button" class="btn-copy" onclick="salinRekening('7125371400')">Salin No. Rek</button>
+          </div>
+
+          <!-- QRIS KOPY -->
+          <div class="qris-card">
+            <div class="qris-title">SCAN QRIS RESMI KOPY</div>
+            <div class="qris-subtitle">Dukung semua aplikasi pembayaran & e-wallet</div>
+            <div class="qris-frame">
+              <img src="img/qris-kopy.jpg" alt="QRIS Kosambi Peduli Yatim" />
+            </div>
+            <div class="qris-note">Kosambi Peduli Yatim — Milad Ke-8</div>
+          </div>
+        </div>
+
+        <button type="button" class="btn-wa" onclick="konfirmasiWA()">
+          📲 Konfirmasi Donasi ke WA Admin
+        </button>
+      </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer class="footer reveal">
+      <h4>Tentang Kosambi Peduli Yatim (KOPY)</h4>
+      <p>
+        Komunitas sosial dan kemanusiaan yang bergerak dalam pendampingan, santunan, dan kegiatan kebersamaan adik-adik yatim di wilayah Kosambi, Kab. Tangerang. Berdiri sejak tahun 2018.
+      </p>
+      <p>
+        <strong>Kontak & Informasi Sinergi:</strong><br />
+        WhatsApp Admin: 0882-9356-0971<br />
+        Pelaksanaan: Minggu, 27 Desember 2026 di Bandara City Mall
+      </p>
+      <div class="footer-bottom">
+        &copy; 2026 Kosambi Peduli Yatim (KOPY) — Milad Ke-8: Bersinergi Bersama.
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast Notifikasi -->
+  <div id="toast" class="toast">Nomor rekening berhasil disalin!</div>
+
+  <script>
+    // Animasi muncul halus saat di-scroll ke bawah
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Pilih nominal preset
+    function pilihNominal(jumlah, elemen) {
+      document.getElementById('nominalInput').value = jumlah;
+      document.querySelectorAll('.preset-btn').forEach(btn => btn.classList.remove('active'));
+      elemen.classList.add('active');
+    }
+
+    // Salin nomor rekening
+    function salinRekening(nomor) {
+      navigator.clipboard.writeText(nomor).then(() => {
+        const toast = document.getElementById('toast');
+        toast.textContent = 'No. Rekening ' + nomor + ' berhasil disalin!';
+        toast.classList.add('show');
+        setTimeout(() => {
+          toast.classList.remove('show');
+        }, 2500);
+      });
+    }
+
+    // Langsung buka chat WA Admin dengan pesan otomatis
+    function konfirmasiWA() {
+      const nama = document.getElementById('namaDonatur').value.trim() || 'Hamba Allah';
+      const nominal = document.getElementById('nominalInput').value || '50000';
+      const formatRupiah = Number(nominal).toLocaleString('id-ID');
+
+      const pesan = `Assalamu'alaikum Admin KOPY,%0A%0ASaya ingin bersinergi dan mengonfirmasi donasi untuk *Milad Ke-8 Kosambi Peduli Yatim (Senyum Ceria Mereka)*:%0A%0A• *Nama:* ${encodeURIComponent(nama)}%0A• *Nominal:* Rp ${formatRupiah}%0A• *Acara:* Minggu, 27 Desember 2026 (Bandara City Mall)%0A%0ASemoga acara berjalan lancar dan membawa keberkahan bagi 100 adik yatim. Aamiin.`;
+
+      const urlWA = `https://wa.me/6288293560971?text=${pesan}`;
+      window.open(urlWA, '_blank');
+    }
+  </script>
+</body>
+</html>
